@@ -3,9 +3,9 @@
 * aviutl2のフィルタプラグインです。
 * オブジェクトの映像をコピーしたり貼り付けたりできます。
 
-<p>
-<img src="images/r1.png" alt="スクリーンショット" width="45%">
-</p>
+| テキストと縁に個別のエフェクト | フレームを跨いで貼り付け |
+| ---- | ---- |
+| <img src="images/r1.png" alt="文字装飾"> | <img src="images/r1_cross_frame.png" alt="フレーム跨ぎ"> |
 
 ## 🚀インストール
 
